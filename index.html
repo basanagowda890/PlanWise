@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PlanWise | Smart Student Daily Planner</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:'Poppins',sans-serif;
+        }
+
+        body{
+            background:#f4f7ff;
+            color:#333;
+        }
+
+        /* Navbar */
+
+        nav{
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            padding:20px 80px;
+            background:white;
+            box-shadow:0 2px 10px rgba(0,0,0,.1);
+        }
+
+        .logo{
+            font-size:32px;
+            font-weight:700;
+            color:#4f46e5;
+        }
+
+        nav ul{
+            display:flex;
+            list-style:none;
+            gap:40px;
+        }
+
+        nav ul li a{
+            text-decoration:none;
+            color:#333;
+            font-weight:500;
+        }
+
+        nav ul li a:hover{
+            color:#4f46e5;
+        }
+
+        .btn{
+            background:#4f46e5;
+            color:white;
+            padding:12px 25px;
+            border-radius:8px;
+            text-decoration:none;
+        }
+
+        /* Hero */
+
+        .hero{
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            padding:80px;
+            background:linear-gradient(135deg,#4f46e5,#2563eb);
+            color:white;
+        }
+
+        .hero-text{
+            width:50%;
+        }
+
+        .hero-text h1{
+            font-size:55px;
+            margin-bottom:20px;
+        }
+
+        .hero-text p{
+            font-size:18px;
+            margin-bottom:30px;
+        }
+
+        .hero-text a{
+            background:white;
+            color:#4f46e5;
+            padding:15px 35px;
+            border-radius:10px;
+            text-decoration:none;
+            font-weight:bold;
+        }
+
+        .hero img{
+            width:450px;
+            border-radius:20px;
+        }
+
+        /* Features */
+
+        .features{
+            padding:70px 80px;
+            text-align:center;
+        }
+
+        .features h2{
+            font-size:40px;
+            margin-bottom:15px;
+        }
+
+        .feature-box{
+            display:grid;
+            grid-template-columns:repeat(4,1fr);
+            gap:25px;
+            margin-top:50px;
+        }
+
+        .card{
+            background:white;
+            padding:30px;
+            border-radius:15px;
+            box-shadow:0 5px 20px rgba(0,0,0,.08);
+            transition:.3s;
+        }
+
+        .card:hover{
+            transform:translateY(-8px);
+        }
+
+        .card i{
+            font-size:45px;
+            color:#4f46e5;
+            margin-bottom:20px;
+        }
+
+        /* Statistics */
+
+        .stats{
+            background:white;
+            padding:60px 80px;
+        }
+
+        .stat-container{
+            display:grid;
+            grid-template-columns:repeat(4,1fr);
+            gap:20px;
+        }
+
+        .stat{
+            text-align:center;
+            background:#eef2ff;
+            padding:30px;
+            border-radius:15px;
+        }
+
+        .stat h2{
+            color:#4f46e5;
+            font-size:45px;
+        }
+
+        /* CTA */
+
+        .cta{
+            background:#4f46e5;
+            color:white;
+            text-align:center;
+            padding:80px;
+        }
+
+        .cta h2{
+            font-size:40px;
+        }
+
+        .cta p{
+            margin:20px 0 35px;
+        }
+
+        .cta a{
+            background:white;
+            color:#4f46e5;
+            padding:15px 35px;
+            text-decoration:none;
+            border-radius:10px;
+            font-weight:bold;
+        }
+
+        /* Footer */
+
+        footer{
+            background:#111827;
+            color:white;
+            padding:30px;
+            text-align:center;
+        }
+
+        @media(max-width:768px){
+
+            nav{
+                flex-direction:column;
+                gap:20px;
+                padding:20px;
+            }
+
+            .hero{
+                flex-direction:column;
+                text-align:center;
+                padding:40px;
+            }
+
+            .hero-text{
+                width:100%;
+            }
+
+            .hero img{
+                width:100%;
+                margin-top:40px;
+            }
+
+            .feature-box,
+            .stat-container{
+                grid-template-columns:1fr;
+            }
+
+        }
+
+    </style>
+
+</head>
+<body>
+
+<!-- Navbar -->
+
+<nav>
+
+    <div class="logo">PlanWise</div>
+
+    <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Planner</a></li>
+        <li><a href="#">Progress</a></li>
+        <li><a href="#">Profile</a></li>
+    </ul>
+
+    <a href="#" class="btn">Get Started</a>
+
+</nav>
+
+<!-- Hero Section -->
+
+<section class="hero">
+
+    <div class="hero-text">
+
+        <h1>Plan Your Day.<br>Achieve Your Goals.</h1>
+
+        <p>
+            PlanWise helps students organize their daily routine,
+            track assignments, set reminders, and improve productivity.
+        </p>
+
+        <a href="#">Start Planning</a>
+
+    </div>
+
+    <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=800" alt="Students">
+
+</section>
+
+<!-- Features -->
+
+<section class="features">
+
+    <h2>Why Choose PlanWise?</h2>
+
+    <p>Your all-in-one student productivity companion.</p>
+
+    <div class="feature-box">
+
+        <div class="card">
+            <i class="fa-solid fa-calendar-days"></i>
+            <h3>Daily Planner</h3>
+            <p>Organize your classes and daily routine.</p>
+        </div>
+
+        <div class="card">
+            <i class="fa-solid fa-bell"></i>
+            <h3>Reminders</h3>
+            <p>Never miss assignments or deadlines.</p>
+        </div>
+
+        <div class="card">
+            <i class="fa-solid fa-chart-line"></i>
+            <h3>Progress</h3>
+            <p>Track your productivity with charts.</p>
+        </div>
+
+        <div class="card">
+            <i class="fa-solid fa-bullseye"></i>
+            <h3>Goals</h3>
+            <p>Complete tasks and build study habits.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Statistics -->
+
+<section class="stats">
+
+    <div class="stat-container">
+
+        <div class="stat">
+            <h2>500+</h2>
+            <p>Tasks Managed</p>
+        </div>
+
+        <div class="stat">
+            <h2>95%</h2>
+            <p>Productivity</p>
+        </div>
+
+        <div class="stat">
+            <h2>30+</h2>
+            <p>Study Sessions</p>
+        </div>
+
+        <div class="stat">
+            <h2>20+</h2>
+            <p>Achievement Badges</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Call to Action -->
+
+<section class="cta">
+
+    <h2>Start Planning Smarter Today</h2>
+
+    <p>
+        Stay organized, manage your tasks, and achieve your academic goals with PlanWise.
+    </p>
+
+    <a href="#">Get Started</a>
+
+</section>
+
+<!-- Footer -->
+
+<footer>
+
+    <h3>PlanWise</h3>
+
+    <p>Smart Student Daily Planner</p>
+
+    <br>
+
+    <p>&copy; 2026 PlanWise. All Rights Reserved.</p>
+
+</footer>
+
+</body>
+</html>
